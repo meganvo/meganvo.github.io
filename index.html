@@ -57,6 +57,13 @@
     .smiley { opacity: 0; transform: rotate(-180deg); }
     .star:hover .asterisk { opacity: 0; transform: rotate(180deg); }
     .star:hover .smiley { opacity: 1; transform: rotate(0deg); }
+    /* No hover on touch screens and phones, so the spin plays once on load */
+    @media (hover: none) and (prefers-reduced-motion: no-preference), (max-width: 480px) and (prefers-reduced-motion: no-preference) {
+      .asterisk { animation: spin-out 0.6s ease 0.8s forwards; }
+      .smiley { animation: spin-in 0.6s ease 0.8s forwards; }
+    }
+    @keyframes spin-out { to { opacity: 0; transform: rotate(180deg); } }
+    @keyframes spin-in { from { opacity: 0; transform: rotate(-180deg); } to { opacity: 1; transform: rotate(0deg); } }
     @media (prefers-reduced-motion: reduce) {
       .asterisk, .smiley { transition: none; }
       .smiley, .star:hover .asterisk { transform: none; }
