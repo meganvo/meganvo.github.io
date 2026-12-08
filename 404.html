@@ -19,8 +19,8 @@
       --label-size: 0.75rem;   /* 12px */
 
       --section-gap: 48px;
-      --page-top: 64px;
-      --page-width: 1040px;
+      --page-top: 48px;
+      --page-side: clamp(20px, 5vw, 48px);
       --text-width: 580px;
       --mark-width: 75px;
       color-scheme: light dark;
@@ -38,7 +38,7 @@
     /* ============ Base ============ */
     *, *::before, *::after { box-sizing: border-box; }
     body { margin: 0; background: var(--paper); color: var(--ink); font-family: 'DM Sans', system-ui, sans-serif; font-size: var(--text-size); line-height: 1.8; -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
-    .page { max-width: var(--page-width); margin: 0 auto; padding: var(--page-top) clamp(20px, 5vw, 48px); }
+    .page { max-width: calc(var(--text-width) + 2 * var(--page-side)); margin: 0 auto; padding: var(--page-top) var(--page-side); }
     a { color: var(--ink); text-underline-offset: 4px; }
     a:hover { color: var(--muted); }
     a:focus-visible { outline: 2px solid var(--ink); outline-offset: 3px; }

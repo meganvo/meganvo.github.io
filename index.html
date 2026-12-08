@@ -4,6 +4,19 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Megan Vo, Product Designer</title>
+  <meta name="description" content="Megan Vo is a product designer with 10 years of experience at startups and large companies, most recently at Etsy.">
+  <link rel="canonical" href="https://meganvo.online/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Megan Vo">
+  <meta property="og:title" content="Megan Vo, Product Designer">
+  <meta property="og:description" content="Megan Vo is a product designer with 10 years of experience at startups and large companies, most recently at Etsy.">
+  <meta property="og:url" content="https://meganvo.online/">
+  <meta property="og:image" content="https://meganvo.online/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="MVO wordmark above the words Megan Vo, Product Designer">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Person", "name": "Megan Vo", "jobTitle": "Product Designer", "url": "https://meganvo.online/", "sameAs": ["https://www.linkedin.com/in/meganmvo/"]}</script>
   <link rel="icon" type="image/png" sizes="32x32" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAAfklEQVR4XmP89oThP8MAAqYBtBsMRh0wGgKjIcBCKBuqmEmgKLlz6gVeLaSqH/AoIBgC6ADmQ/SQQPc5sWDohQAMkOtjdDDgIUCyA0Bxjy0n4BInBEh2ALUBybkABgiVB8SCAQ+BUQeMhsBoCDCO9guILbFoBUYdMBoCAx4CAJ3yHKNkuH2qAAAAAElFTkSuQmCC">
   <link rel="apple-touch-icon" sizes="180x180" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALQAAAC0CAIAAACyr5FlAAAB9UlEQVR4Xu3bsY3CQBBAUUBXBAVQA/3H1EBIcBUQ0wC70md1JzDv5caWZX2PRmZ/v+3gqYP7woiHAw8HnXKgHHTKgXLQKQfKQaccKAedcqAcdMqBctApB8pBpxwoB51yoBx0yoFy0CkHykGnHCgHnXKgHHTKgXLQKQfKQaccKAedcqAcdMqBctApB8pBpxwoB51yoBx0yoFy0CkHykH30w/5D6fz8eXTXC+/Lx+74hOvec5rBa8VOuVAOeiUA+WgUw6Ug045GHrTDemK+aZyZX+6sgP9RMqBmYNOOVAOOuVAOeiUA+WgUw6GNrghnfu2LecK5cDMQaccKAedcqAcdMqBctApB0Mb3JDOvxJd2ZD+3S+/J+XAzEGnHCgHnXKgHHTKgXLQKQdDG9yQzq38y/7bKAdmDjrlQDnolAPloFMOlINOOVAOOuVAOeiUA+WgUw6Ug045UA465UA56JQD5aBTDpSDTjlQDjrlQDnolAPloFMOlINOOVAOOuVAOeiUA+WgUw6G9vebu8NzyoGZg045UA465UA56JQD5aBTDpSDTjlQDjrlQDnolAPloFMOlINOOVAOOuVAOeiUA+WgUw6Ug045UA465UA56JQD5aBTDpSDTjlQDjrlQDnolAPloFMOlINOOVAOOuVAOeiUA+WgUw6GHiA/F5dhYvUTAAAAAElFTkSuQmCC">
   <style>
@@ -19,8 +32,8 @@
       --label-size: 0.75rem;   /* 12px */
 
       --section-gap: 48px;
-      --page-top: 64px;
-      --page-width: 1040px;
+      --page-top: 48px;
+      --page-side: clamp(20px, 5vw, 48px);
       --text-width: 580px;
       --mark-width: 75px;
       color-scheme: light dark;
@@ -38,7 +51,7 @@
     /* ============ Base ============ */
     *, *::before, *::after { box-sizing: border-box; }
     body { margin: 0; background: var(--paper); color: var(--ink); font-family: 'DM Sans', system-ui, sans-serif; font-size: var(--text-size); line-height: 1.8; -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
-    .page { max-width: var(--page-width); margin: 0 auto; padding: var(--page-top) clamp(20px, 5vw, 48px); }
+    .page { max-width: calc(var(--text-width) + 2 * var(--page-side)); margin: 0 auto; padding: var(--page-top) var(--page-side); }
     a { color: var(--ink); text-underline-offset: 4px; }
     a:hover { color: var(--muted); }
     a:focus-visible { outline: 2px solid var(--ink); outline-offset: 3px; }
@@ -75,21 +88,21 @@
     /* ============ Intro ============ */
     h1 { font-size: var(--name-size); font-weight: 500; line-height: 1.4; margin-bottom: 12px; }
     .intro { max-width: var(--text-width); }
-    .intro p + p { margin-top: 1.8em; }
+    .intro p + p { margin-top: 12px; }
 
     /* ============ Experience and contact ============ */
     section { margin-top: var(--section-gap); }
-    section + section { margin-top: 24px; }
-    h2 { font-size: var(--label-size); font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; line-height: 1.6; margin-bottom: 10px; }
-    .jobs li { display: grid; grid-template-columns: 7.5rem 6.875rem 1fr; column-gap: 24px; padding: 4px 0; }
-    .years { color: var(--muted); }
-    .contact li + li { margin-top: 12px; }
+    h2 { font-size: var(--label-size); font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; line-height: 1.6; margin-bottom: 12px; }
+    .jobs li { display: grid; grid-template-columns: 7.5rem 1fr 1fr; column-gap: 24px; padding: 4px 0; }
+    .jobs span + span { color: var(--muted); }
+    .projects a { display: inline-block; }
+    .contact li + li { margin-top: 4px; }
     .contact a { display: inline-block; min-width: 24px; }
 
     /* ============ Phones ============ */
     @media (max-width: 480px) {
       :root { --page-top: 32px; --section-gap: 36px; }
-      .jobs li { grid-template-columns: 1fr; }
+      .jobs li { grid-template-columns: 1fr; padding: 8px 0; }
     }
 
     /* ============ Embedded font: DM Sans, SIL Open Font License. No need to edit. ============ */
@@ -107,16 +120,21 @@
       <div class="intro">
         <h1>Megan Vo, Product Designer</h1>
         <p>I'm a product designer with 10 years of experience at early-stage startups and large companies. Most recently at Etsy, I designed experiences that made selling easier. I'm currently seeking new opportunities.</p>
-        <p>To learn more about my work, send over an <a href="mailto:meganmvo@gmail.com">email</a>. In the meantime, here's my <a href="http://azngrl1423.deviantart.com/" target="_blank" rel="noopener noreferrer">middle school Deviantart<span class="sr-only"> (opens in a new tab)</span></a>.</p>
+        <p>Send over an <a href="mailto:meganmvo@gmail.com">email</a> if you’d like to learn more about my work. In the meantime, here's my middle school <a href="http://azngrl1423.deviantart.com/" target="_blank" rel="noopener noreferrer">Deviantart<span class="sr-only"> (opens in a new tab)</span></a>.</p>
       </div>
+
+      <section class="projects" aria-labelledby="projects">
+        <h2 id="projects">Personal projects</h2>
+        <p><a href="/crosswords/">Crossword Zines</a> <span aria-hidden="true">→</span></p>
+      </section>
 
       <section aria-labelledby="experience">
         <h2 id="experience">Experience</h2>
         <ul class="jobs" role="list">
-          <li><span class="years">2020–2025</span> <span>Etsy</span> <span>Senior Product Designer</span></li>
-          <li><span class="years">2017–2020</span> <span>Grubhub</span> <span>Senior Product Designer</span></li>
-          <li><span class="years">2014–2016</span> <span>RigUp</span> <span>Lead Product Designer</span></li>
-          <li><span class="years">2014</span> <span>Spredfast</span> <span>User Experience Designer</span></li>
+          <li><span>Etsy</span> <span>Senior Product Designer</span> <span>2020–2025</span></li>
+          <li><span>Grubhub</span> <span>Senior Product Designer</span> <span>2016–2020</span></li>
+          <li><span>RigUp</span> <span>Lead Product Designer</span> <span>2015–2016</span></li>
+          <li><span>Spredfast</span> <span>User Experience Designer</span> <span>2014</span></li>
         </ul>
       </section>
 
